@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+  <title>Annivasary Countdown Page</title>
+</head>
+<body>
+  <main class="grid-stack">
+    <picture>
+      <source media="(min-width:900px)" srcset="herobg-desktop.jpg">
+      <img src="herobg-mobile.jpg" alt="">
+    </picture>
+    <section>
+      <h1>S & W</h1>
+      <h2>Countdown to Our 6th Anniversary</h2>
+      <div class="countdown">
+        <div class="time-block">
+          <span class="time-value" id="days">00</span>
+          <span class="time-label">Days</span>
+        </div>
+        <span class="sperator">:</span>
+        <div class="time-block">
+          <span class="time-value" id="hours">00</span>
+          <span class="time-label">Hours</span>
+        </div>
+        <span class="sperator">:</span>
+        <div class="time-block">
+          <span class="time-value" id="minutes">00</span>
+          <span class="time-label">Minutes</span>
+        </div>
+        <span class="sperator">:</span>
+        <div class="time-block">
+          <span class="time-value" id="seconds">00</span>
+          <span class="time-label">Seconds</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

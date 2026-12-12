@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+:root {
+  --bg: #050505;
+  --text-dim: #98fafd;
+  --accent: #8bf1a1;
+  --font-color: #FEFDFD;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--font-color);
+  font-family: cinzel;
+}
+
+.grid-stack {
+  display: grid;
+  grid-template-areas: stack;
+  place-content: center;
+
+  & > * {
+    grid-area: stack;
+  }
+}
+
+section {
+  text-align: center;
+  h1 {
+    font-family: 'cinzel decorative';
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: .125em;
+    margin-top: 3rem;
+  }
+  h2 {
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  & > h2, .countdown {
+    margin-top: 2rem;
+  }
+  
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  
+}
+
+.time-block {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1rem;
+  min-width: 40px;
+  backdrop-filter: blur(10px);
+}
+
+.time-value {
+  font-family: 'cinzel';
+  font-weight: 900;
+  display: block;
+  font-size: 1rem;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+  background: linear-gradient(135deg, var(--font-color), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.time-label {
+  font-family: 'cinzel decorative';
+  font-weight: 400;
+  font-size: 0.5rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.separator {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  opacity: 0.5;
+}
